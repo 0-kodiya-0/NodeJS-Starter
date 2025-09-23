@@ -1,9 +1,9 @@
 import type { Request, Response, NextFunction } from 'express';
-import { UserService } from '@services/userService.ts';
+import { UserService } from '@src/services/user.service';
 import { JsonSuccess, AuthError } from '@types';
 import { logger } from '@utils/logger.ts';
-import type { AuthRequest } from 'src/middlewares/auth';
-import { asyncHandler } from '@utils/responseHandlers.ts';
+import type { AuthRequest } from '@src/middlewares/auth.middleware';
+import { asyncHandler } from '@src/utils/response.handlers';
 
 const setTokenCookie = (res: Response, token: string): void => {
   const cookieOptions = {

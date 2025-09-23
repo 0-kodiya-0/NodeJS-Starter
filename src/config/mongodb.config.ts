@@ -10,7 +10,7 @@ import {
   getNodeEnv,
 } from './env.config.ts';
 import { logger } from '@utils/logger.ts';
-import { processCleanup } from '@utils/processCleanup.ts';
+import { processCleanup } from '@src/utils/process.cleanup.ts';
 import { DatabaseConnectionError } from './database.config.types.ts';
 
 let isInitialized = false;

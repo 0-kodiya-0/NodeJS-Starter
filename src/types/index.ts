@@ -1,3 +1,3 @@
-export * from '@models/User.types';
-export * from '@services/userService.types';
-export * from '@utils/responseHanlders.types';
+export * from '@src/models/user.model.types';
+export * from '@src/services/user.service.types';
+export * from '@src/utils/response.hanlders.types';

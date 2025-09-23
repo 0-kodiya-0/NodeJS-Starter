@@ -7,12 +7,12 @@ import {
   beforeEach,
 } from 'vitest';
 import testBase from '@tests/testBase.ts';
-import { startServer } from '@src/index.ts';
+import { startServer } from '@config/express.config';
 import type { Server } from 'http';
 import { initializeDB } from '@src/config/mongodb.config';
-import { processCleanup } from '@utils/processCleanup.ts';
+import { processCleanup } from '@src/utils/process.cleanup';
 import TestAgent from 'supertest/lib/agent';
-import { User } from '@models/User.ts';
+import { User } from '@src/models/user.model';
 
 describe('Authentication API', () => {
   let testSession: TestAgent;

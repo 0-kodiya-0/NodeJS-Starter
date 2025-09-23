@@ -1,7 +1,10 @@
 import { Router } from 'express';
-import { AuthController } from '@controllers/authController.ts';
-import { requireRole, validate } from 'src/middlewares/validation.ts';
-import { authenticateJWT } from 'src/middlewares/auth.ts';
+import { AuthController } from '@src/controllers/auth.controller.ts';
+import {
+  requireRole,
+  validate,
+} from 'src/middlewares/validation.middleware.ts';
+import { authenticateJWT } from 'src/middlewares/auth.middleware.ts';
 import {
   registerSchema,
   loginSchema,

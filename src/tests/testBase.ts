@@ -1,7 +1,7 @@
 import supertest from 'supertest';
 import { Server } from 'http';
 import mongoose from 'mongoose';
-import { User } from '@models/User.ts';
+import { User } from '@src/models/user.model';
 import type { IUserDocument } from '@types';
 
 const createSuperTestSession = (app: Server) => {

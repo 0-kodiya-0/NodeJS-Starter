@@ -1,5 +1,5 @@
 import jwt from 'jsonwebtoken';
-import { User } from '@models/User.ts';
+import { User } from '@src/models/user.model';
 import { getJwtSecret } from '@config/env.config.ts';
 import { logger } from '@utils/logger.ts';
 import type {

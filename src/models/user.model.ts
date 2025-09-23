@@ -1,6 +1,6 @@
 import mongoose, { Schema } from 'mongoose';
 import bcrypt from 'bcryptjs';
-import type { IUserDocument } from './User.types';
+import type { IUserDocument } from './user.model.types';
 
 const userSchema = new Schema<IUserDocument>(
   {

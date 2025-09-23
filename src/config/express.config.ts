@@ -1,15 +1,15 @@
 import express from 'express';
 import cors from 'cors';
 import { getPort, getFrontendUrl, getNodeEnv } from '@config/env.config.ts';
-import authRoutes from '@routes/authRoutes.ts';
+import authRoutes from '@routes/auth.routes';
 import {
   jwtErrorHandler,
   mongoErrorHandler,
   successHandler,
   errorHandler,
   notFoundHandler,
-} from '@utils/responseHandlers.ts';
-import { processCleanup } from '@utils/processCleanup.ts';
+} from '@src/utils/response.handlers';
+import { processCleanup } from '@src/utils/process.cleanup';
 import { logger } from '@utils/logger.ts';
 import cookieParser from 'cookie-parser';
 import expressWinston from 'express-winston';

@@ -2,7 +2,7 @@ import passport from 'passport';
 import type { Request } from 'express';
 import { Strategy as JwtStrategy, ExtractJwt } from 'passport-jwt';
 import type { StrategyOptions } from 'passport-jwt';
-import { User } from '@models/User.ts';
+import { User } from '@src/models/user.model.ts';
 import { getJwtSecret } from './env.config.ts';
 
 // Custom cookie extractor function
