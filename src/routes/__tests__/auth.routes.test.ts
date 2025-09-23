@@ -6,7 +6,7 @@ import {
   afterAll,
   beforeEach,
 } from 'vitest';
-import testBase from '@tests/testBase.ts';
+import testBase from '@src/tests/test.base';
 import { startServer } from '@config/express.config';
 import type { Server } from 'http';
 import { initializeDB } from '@src/config/mongodb.config';

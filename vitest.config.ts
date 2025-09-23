@@ -8,7 +8,7 @@ export default defineConfig({
     include: ['src/**/__tests__/*.{test,spec}.{js,ts}'],
     pool: 'threads',
     maxWorkers: 1,
-    setupFiles: ['./src/tests/setupEnv.ts'],
+    setupFiles: ['./src/tests/setup.env.ts'],
     coverage: {
       provider: 'v8',
       reporter: ['text', 'json', 'html'],

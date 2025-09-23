@@ -1,5 +1,5 @@
 import { afterAll } from 'vitest';
-import testBase from './testBase';
+import testBase from './test.base';
 
 // Override for test environment
 process.env.NODE_ENV = 'test';
